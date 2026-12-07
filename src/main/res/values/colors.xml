@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AURA OS Color Palette -->
+
+    <!-- Base colors -->
+    <color name="aurablack">#050511</color>
+    <color name="auramidnight">#0A0A1A</color>
+    <color name="auradarkgray">#1A1A2E</color>
+    <color name="auragray">#2D2D3E</color>
+    <color name="auralightgray">#5A5A6E</color>
+    <color name="aurawhite">#E0E0E0</color>
+    <color name="auratransparent">#00000000</color>
+
+    <!-- Neon accent colors (per feature) -->
+    <color name="auraelectric_blue">#00FFAA</color>
+    <color name="auraneon_cyan">#00AAFF</color>
+    <color name="auraneon_green">#00FF00</color>
+    <color name="auragolden_yellow">#FFC107</color>
+    <color name="auracoral_red">#FF6B6B</color>
+    <color name="aurasky_blue">#80D8FF</color>
+    <color name="aurapurple">#D1C4E9</color>
+    <color name="auralight_yellow">#FFF176</color>
+    <color name="auraneon_red">#FF5252</color>
+    <color name="auraviolet">#E1BEE7</color>
+    <color name="auramber">#FF8A65</color>
+    <color name="aurablue_gray">#607D8B</color>
+
+    <!-- Glow colors -->
+    <color name="auraelectric_blue_glow">#00FFAA88</color>
+    <color name="auraneon_cyan_glow">#00AAFF88</color>
+    <color name="auraneon_green_glow">#00FF0088</color>
+    <color name="auragolden_yellow_glow">#FFC10788</color>
+    <color name="auracoral_red_glow">#FF6B6B88</color>
+    <color name="aurasky_blue_glow">#80D8FF88</color>
+    <color name="aurapurple_glow">#D1C4E988</color>
+    <color name="auralight_yellow_glow">#FFF17688</color>
+    <color name="auraneon_red_glow">#FF525288</color>
+    <color name="auraviolet_glow">#E1BEE788</color>
+    <color name="auramber_glow">#FF8A6588</color>
+    <color name="aurablue_gray_glow">#607D8B88</color>
+
+    <!-- Gradient colors -->
+    <color name="auraelectric_blue_gradient">#00FFCC</color>
+    <color name="auraneon_cyan_gradient">#00CCFF</color>
+    <color name="auraneon_green_gradient">#00FF44</color>
+    <color name="auragolden_yellow_gradient">#FFD700</color>
+    <color name="auracoral_red_gradient">#FF5F5F</color>
+    <color name="aurasky_blue_gradient">#6CC2FF</color>
+    <color name="aurapurple_gradient">#BCAAFF</color>
+    <color name="auralight_yellow_gradient">#FFF59D</color>
+    <color name="auraneon_red_gradient">#FF5F5F</color>
+    <color name="auraviolet_gradient">#D1C4E9</color>
+    <color name="auramber_gradient">#FFB74D</color>
+    <color name="aurablue_gray_gradient">#90A4AE</color>
+
+    <!-- Surface and background -->
+    <color name="aurasurface">#1A1A2E</color>
+    <color name="aurasurface_light">#25253B</color>
+    <color name="aurabackground">#050511</color>
+    <color name="aurabackground_light">#0D0D17</color>
+    <color name="auracard">#12121F</color>
+    <color name="auracard_light">#1E1E2A</color>
+
+    <!-- Material 3 colors -->
+    <color name="colorPrimary">#00FFAA</color>
+    <color name="colorPrimaryDark">#00CC99</color>
+    <color name="colorOnPrimary">#000000</color>
+    <color name="colorSecondary">#00AAFF</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorSurface">#1A1A2E</color>
+    <color name="colorOnSurface">#E0E0E0</color>
+    <color name="colorError">#FF5F5F</color>
+    <color name="colorOnError">#FFFFFF</color>
+</resources>

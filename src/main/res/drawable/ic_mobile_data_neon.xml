@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00FF00"
+        android:pathData="M2 4h4v14H2V4zm4-4h8v5h-8V2zm4 16h5v-5h-5v5zM6 10h4v8H6v-8zm4 4h6v10h-6v-10zm4-12v4h12v-H12zm-4 8H8v4h8v-4zm-4 4c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm-8 8c1.1 0 2-.9 2-2h4c0 1.1.89 2 2 2zm8-4h-4c0 1.1.89 2 2 2s2-.89 2-2h-4c0-1.1-.89-2-2-2s-2 .9-2 2zm-8-8c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2s-2.01-.89-2-2h4c0-1.1.89-2 2-2s-2 .9-2 2zm8 4h-4c0-1.1-.89-2-2-2s2 .9-2 2h4c0 1.1.89 2 2 2zm-4 4c1.1 0 2-.9 2-2h2c0 1.1.9 2 2 2h-2c0-1.1-.9 2-2 2s2-.9 2-2h2c0 1.1.9 2 2-2zm12-4h-2v2h-2V5h-2v2H12v2zm-4-4h-2v2H4v-2h6v-2zm4 4v2H8v-2h6v-2zm-8 0v2H4v-2h6v-2zM12 0c1.1 0 2 .9 2 2h4c0-1.1 .9-2 2-2h-4C14 .9 13 0 12 0zm0 2c1.1 0 2 .9 2 2h2c0-1.1.9-2 2-2h-2c0-1.1-.9-2-2-2s-2 .9-2 2h2c0 1.1.9 2 2 2v-2zM4 16c1.1 0 2-.9 2-2h14c0-1.1-.9-2-2-2h-8c0-1.1.9-2 2-2s2 .9 2 2h8c1.1 0 2 .9 2 2h-8c0-1.1-.9-2-2-2H4z"/>
+</vector>
