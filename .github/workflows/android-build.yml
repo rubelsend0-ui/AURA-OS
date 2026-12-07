@@ -23,7 +23,7 @@ jobs:
           cache: 'gradle'
 
       - name: Grant execute permission for gradlew
-        run: chmod +x gradlew
+        run: chmod +x aura-app/gradlew
 
       - name: Cache Gradle
         uses: actions/cache@v3
@@ -31,15 +31,15 @@ jobs:
           path: |
             ~/.gradle/cache
             ~/.gradle/wrapper
-          key: ${{ runner.os }}-gradle-${{ hashFiles('build.gradle.kts', 'settings.gradle.kts') }}
+          key: ${{ runner.os }}-gradle-${{ hashFiles('aura-app/build.gradle.kts', 'aura-app/settings.gradle.kts') }}
           restore-keys: |
             ${{ runner.os }}-gradle
 
       - name: Build with Gradle
-        run: ./gradlew assembleDebug
+        run: ./aura-app/gradlew assembleDebug
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: AURA-OS-Debug-APK
-          path: app/build/outputs/apk/debug/*.apk
+          path: aura-app/build/outputs/apk/debug/*.apk
